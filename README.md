@@ -5,9 +5,9 @@ Export all your recipes from [cinc.kitchen](https://www.cinc.kitchen) to a JSON 
 ## Usage
 
 1. Log in to [cinc.kitchen](https://www.cinc.kitchen)
-2. Open the browser console (`Cmd+Option+J` on Mac, `Ctrl+Shift+J` on Windows/Linux)
+2. Open the browser console 
 3. Copy and paste the contents of `export-recipes.js` into the console
-4. Press Enter and wait for the export to complete
+4. Run the code and wait for the export to complete
 5. A `cinc-recipes.json` file will download automatically
 
 ## What's exported
